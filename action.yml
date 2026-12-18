@@ -35,5 +35,5 @@ outputs:
     description: "Whether the solution requires new system inputs after being published."
 
 runs:
-  using: node20
+  using: node24
   main: dist/index.js
